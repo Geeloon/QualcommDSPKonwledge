@@ -1,0 +1,3 @@
+Checking 111 unique external URLs...
+Checked 28 Markdown files; 920 links; 111 unique external URLs.
+PASS: structure/link checks passed

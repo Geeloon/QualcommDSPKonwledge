@@ -1,0 +1,3 @@
+Anchor check (2026-12-17): 449 anchored official-doc links checked; 449 resolved; 0 unresolved.
+Docs indexes used: 80-N3040-23
+RESULT PASS
